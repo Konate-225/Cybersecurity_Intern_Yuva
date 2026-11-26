@@ -1,0 +1,47 @@
+# Nmap 7.98 scan initiated Thu Nov 26 18:35:43 2026 as: /usr/lib/nmap/nmap --privileged --script vuln -p 1099,1524,2049,2121,3632,6667,6697,8009 -oN Vuln_Scan2.txt 192.168.179.130
+Nmap scan report for 192.168.179.130
+Host is up (0.0011s latency).
+
+PORT     STATE SERVICE
+1099/tcp open  rmiregistry
+| rmi-vuln-classloader: 
+|   VULNERABLE:
+|   RMI registry default configuration remote code execution vulnerability
+|     State: VULNERABLE
+|       Default configuration of RMI registry allows loading classes from remote URLs which can lead to remote code execution.
+|       
+|     References:
+|_      https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/misc/java_rmi_server.rb
+1524/tcp open  ingreslock
+2049/tcp open  nfs
+2121/tcp open  ccproxy-ftp
+3632/tcp open  distccd
+| distcc-cve2004-2687: 
+|   VULNERABLE:
+|   distcc Daemon Command Execution
+|     State: VULNERABLE (Exploitable)
+|     IDs:  CVE:CVE-2004-2687
+|     Risk factor: High  CVSSv2: 9.3 (HIGH) (AV:N/AC:M/Au:N/C:C/I:C/A:C)
+|       Allows executing of arbitrary commands on systems running distccd 3.1 and
+|       earlier. The vulnerability is the consequence of weak service configuration.
+|       
+|     Disclosure date: 2002-02-01
+|     Extra information:
+|       
+|     uid=1(daemon) gid=1(daemon) groups=1(daemon)
+|   
+|     References:
+|       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2004-2687
+|       https://nvd.nist.gov/vuln/detail/CVE-2004-2687
+|_      https://distcc.github.io/security.html
+6667/tcp open  irc
+| irc-botnet-channels: 
+|_  ERROR: Closing Link: [192.168.179.129] (Too many unknown connections from your IP)
+6697/tcp open  ircs-u
+|_ssl-ccs-injection: No reply from server (TIMEOUT)
+| irc-botnet-channels: 
+|_  ERROR: Closing Link: [192.168.179.129] (Too many unknown connections from your IP)
+8009/tcp open  ajp13
+MAC Address: 00:0C:29:FA:DD:34 (VMware)
+
+# Nmap done at Thu Nov 26 18:36:27 2026 -- 1 IP address (1 host up) scanned in 43.14 seconds
