@@ -5,6 +5,7 @@ This is my work during my internship at YUVA Intern.
 
 | Task | Folder |
 |------|--------|
-| 1. Security Fundamentals Assessment | (report submitted separately) |
+| 1. Security Fundamentals Assessment | [Task1_Security_Fundamentals](Task1_Security_Fundamentals/) |
 | 2. Hands-On Lab Implementation | [Task2_Hands_On_Lab](Task2_Hands_On_Lab/) |
-| 3–6 | In progress |
+| 3. Case Study (Capital One 2019) | [Task3_Case_Study](Task3_Case_Study/) |
+| 4–6 | In progress |
