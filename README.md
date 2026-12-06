@@ -10,4 +10,4 @@ This is my work during my internship at YUVA Intern.
 | 3. Case Study (Capital One 2019) | [Task3_Case_Study](Task3_Case_Study/) |
 | 4. Security Tool Mastery Project | [Task4_Tool_Mastery](Task4_Tool_Mastery/) |
 | 5. Security Report & Documentation | [Task5_Security_Report](Task5_Security_Report/) |
-| 6 | In progress |
+| 6. Final Capstone Project | [Task6_Final_Capstone](Task6_Final_Capstone/) |
